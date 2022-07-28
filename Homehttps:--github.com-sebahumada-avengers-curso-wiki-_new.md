@@ -2,4 +2,4 @@
 
 ## Hola Mundo!!!
 
-1. [Instalaciones](https://github.com/sebahumada/avengers-curso/wiki/Instalaciones#instalaciones-a-seguir)
+1. [Instalaciones](Instalaciones)
