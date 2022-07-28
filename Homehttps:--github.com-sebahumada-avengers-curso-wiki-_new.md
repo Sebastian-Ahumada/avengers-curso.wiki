@@ -2,4 +2,3 @@
 
 ## Hola Mundo!!!
 
-1. [Instalaciones](Instalaciones)
