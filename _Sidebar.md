@@ -1,6 +1,4 @@
-# Header
+# [Home](Home)
 
-## Body
-
-
-### Footer
+1. [Información](Contact)
+2. [Instalaciones](Instalaciones)
